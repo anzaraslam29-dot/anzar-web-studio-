@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANZAR WEB STUDIO | Websites That Work</title>
+<style>
+:root{--gold:#d8b45a;--gold2:#f2d98d;--bg:#090a0d;--panel:#14161c;--muted:#aeb3bd;--white:#f7f7f5;--line:rgba(216,180,90,.24)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}.hidden{display:none!important}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(8,9,12,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1.5px;font-size:20px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:22px;align-items:center;color:#d5d6d9;font-size:14px}.navlinks a:hover{color:var(--gold)}.goldbtn,.outlinebtn{border:0;border-radius:9px;padding:12px 17px;font-weight:800;display:inline-block}.goldbtn{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#17130a}.outlinebtn{border:1px solid var(--gold);color:var(--gold);background:transparent}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 11px;border-radius:8px}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}.hero{min-height:570px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding-top:65px;padding-bottom:65px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:18px 0}.hero h1 span{color:var(--gold)}.hero p{color:var(--muted);font-size:17px;line-height:1.75;max-width:600px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.heroart{height:390px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(216,180,90,.17),rgba(20,22,28,.65)),url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200') center/cover;box-shadow:0 25px 80px #000;position:relative;overflow:hidden}.heroart:after{content:"DESIGN • BUILD • GROW";position:absolute;bottom:22px;left:22px;background:#090a0de8;border:1px solid var(--line);padding:13px 17px;border-radius:10px;color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:bold}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:5px 0 70px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px}.stat b{display:block;color:var(--gold);font-size:25px}.stat span{font-size:13px;color:var(--muted)}
+section{padding:65px 0}.sectionhead{text-align:center;margin-bottom:34px}.sectionhead h2{font-size:36px;margin:10px 0}.sectionhead p{color:var(--muted);line-height:1.6}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-5px);border-color:var(--gold)}.cardimg{height:185px;background-size:cover;background-position:center;position:relative}.tag{position:absolute;top:13px;left:13px;background:#0b0c0fe8;color:var(--gold);border:1px solid var(--line);padding:7px 10px;border-radius:20px;font-size:11px;font-weight:bold}.cardbody{padding:20px}.cardbody h3{margin:0 0 9px;font-size:20px}.cardbody p{color:var(--muted);font-size:14px;line-height:1.6;min-height:45px}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px}.price{color:var(--gold);font-weight:800}.services{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.service{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:14px}.service .ico{font-size:27px}.service h3{font-size:16px}.service p{font-size:13px;line-height:1.6;color:var(--muted)}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.pricebox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:25px}.pricebox.featured{border-color:var(--gold);box-shadow:0 0 35px #d8b45a12}.pricebox h3{margin-top:0}.amount{font-size:32px;color:var(--gold);font-weight:900}.pricebox ul{padding-left:19px;color:var(--muted);line-height:2;font-size:14px}
+.<a href="mailto:anzaraslam29@gmail.com" class="btn">
+  Email Us
+</a>box{display:grid;grid-template-columns:1fr 1fr;gap:25px;background:linear-gradient(120deg,#17181c,#101116);border:1px solid var(--line);padding:30px;border-radius:18px}.contactbox p{color:var(--muted);line-height:1.7}.contactform{display:grid;gap:10px}.contactform input,.contactform textarea{width:100%;padding:13px;background:#090a0d;border:1px solid #34343a;border-radius:8px;color:white}.contactform textarea{min-height:100px;resize:vertical}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.footerrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.demohead{padding:28px 0;border-bottom:1px solid var(--line);background:#101116}.demohead .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px}.demomain{min-height:70vh;padding:35px 0 70px}.demohero{padding:55px 25px;border-radius:18px;background:linear-gradient(90deg,#08090de8,#08090d66),var(--demoimg) center/cover;min-height:270px;display:flex;flex-direction:column;justify-content:center}.demohero h1{font-size:clamp(34px,5vw,55px);margin:10px 0}.demohero p{max-width:600px;line-height:1.7;color:#e1e1e1}.demogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.demotile{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}.demotile h3{margin:5px 0}.demotile p{color:var(--muted);font-size:14px;line-height:1.5}.demoform{display:grid;gap:10px;max-width:520px;margin-top:25px}.demoform input,.demoform select,.demoform textarea{background:#0a0b0f;border:1px solid #45454a;color:white;padding:12px;border-radius:8px}
+.fooditem{display:flex;gap:12px;align-items:center}.fooditem .foodprice{margin-left:auto;color:var(--gold);font-weight:bold}.smallbtn{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:8px 11px;border-radius:7px}.cartbar{position:sticky;bottom:10px;background:#0b0c0ff2;border:1px solid var(--gold);padding:14px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;margin-top:20px;gap:10px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:45px}.heroart{height:270px}.cards{grid-template-columns:repeat(2,1fr)}.services{grid-template-columns:repeat(2,1fr)}.prices{grid-template-columns:1fr}.contactbox{grid-template-columns:1fr}.demogrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.navlinks{display:none;position:absolute;top:60px;left:0;right:0;background:#0b0c0f;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav>.goldbtn{display:none}.cards,.stats,.services,.demogrid{grid-template-columns:1fr}.hero{min-height:auto}.sectionhead h2{font-size:29px}.demohead .wrap{align-items:flex-start;flex-direction:column}.cardbody p{min-height:0}}
+</style>
+</head>
+<body>
+<div id="studio">
+<header class="topbar"><nav class="nav">
+<a class="brand" href="#home">ANZAR <span>WEB STUDIO</span></a>
+<button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+<div class="navlinks">
+<a href="#home">Home</a><a href="#work">Our Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+</div>
+<a class="goldbtn" href="#contact">Start a Project</a>
+</nav></header>
+<main>
+<div class="wrap" id="home">
+<div class="hero">
+<div>
+<div class="eyebrow">Creative digital studio</div>
+<h1>We build websites that <span>grow</span> your business.</h1>
+<p>Modern, mobile-friendly websites for schools, restaurants, shops, clinics and travel businesses. Explore our live-in-page demos and choose the style you like.</p>
+<div class="actions">
+<a class="goldbtn" href="#work">Explore Demo Websites</a>
+<a class="outlinebtn" href="#contact">Get a Website</a>
+</div>
+</div>
+<div class="heroart"></div>
+</div>
+<div class="stats">
+<div class="stat"><b>5+</b><span>Website demo categories</span></div>
+<div class="stat"><b>100%</b><span>Mobile-friendly layouts</span></div>
+<div class="stat"><b>1 File</b><span>All demos included</span></div>
+</div>
+</div>
+<section id="work">
+<div class="wrap">
+<div class="sectionhead">
+<div class="eyebrow">Selected projects</div>
+<h2>Explore Our Demo Websites</h2>
+<p>Tap any demo to open it. Use the “Back to Studio” button to return here.</p>
+</div>
+<div class="cards">
+<article class="card">
+<div class="cardimg" style="background-image:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=900')"><span class="tag">EDUCATION</span></div>
+<div class="cardbody"><h3>Modern Academy</h3><p>School website with classes, teachers, timings and admission enquiry.</p><div class="cardfoot"><span class="price">School Demo</span><button class="goldbtn" onclick="openDemo('school')">View Demo ↗</button></div></div>
+</article>
+<article class="card">
+<div class="cardimg" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900')"><span class="tag">RESTAURANT</span></div>
+<div class="cardbody"><h3>ANZAR Food House</h3><p>Restaurant menu, food categories, prices and a working sample cart.</p><div class="cardfoot"><span class="price">Restaurant Demo</span><button class="goldbtn" onclick="openDemo('restaurant')">View Demo ↗</button></div></div>
+</article>
+<article class="card">
+<div class="cardimg" style="background-image:url('https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=900')"><span class="tag">E-COMMERCE</span></div>
+<div class="cardbody"><h3>ANZAR Mart</h3><p>Online store demo with product categories, search and add-to-cart.</p><div class="cardfoot"><span class="price">Shopping Demo</span><button class="goldbtn" onclick="openDemo('shop')">View Demo ↗</button></div></div>
+</article>
+<article class="card">
+<div class="cardimg" style="background-image:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900')"><span class="tag">HEALTHCARE</span></div>
+<div class="cardbody"><h3>ANZAR Medical Store</h3><p>Medicine categories, sample products and appointment/contact request.</p><div class="cardfoot"><span class="price">Medical Demo</span><button class="goldbtn" onclick="openDemo('medical')">View Demo ↗</button></div></div>
+</article>
+<article class="card">
+<div class="cardimg" style="background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=900')"><span class="tag">TRAVEL</span></div>
+<div class="cardbody"><h3>ANZAR Travel</h3><p>Travel packages, destination highlights and Umrah enquiry form.</p><div class="cardfoot"><span class="price">Travel Demo</span><button class="goldbtn" onclick="openDemo('travel')">View Demo ↗</button></div></div>
+</article>
+<article class="card">
+<div class="cardimg" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900')"><span class="tag">CUSTOM</span></div>
+<div class="cardbody"><h3>Custom Business Website</h3><p>Need a different type of website? We can design a layout around your idea.</p><div class="cardfoot"><span class="price">Made to order</span><a class="goldbtn" href="#contact">Discuss ↗</a></div></div>
+</article>
+</div>
+</div>
+</section>
+<section id="services">
+<div class="wrap">
+<div class="sectionhead">
+<div class="eyebrow">What we do</div>
+<h2>Our Services</h2>
+<p>Everything needed to give a business a professional online presence.</p>
+</div>
+<div class="services">
+<div class="service"><div class="ico">🌐</div><h3>Business Websites</h3><p>Professional pages for shops, companies and service providers.</p></div>
+<div class="service"><div class="ico">🛒</div><h3>Online Stores</h3><p>Product listings, categories, carts and order enquiry flows.</p></div>
+<div class="service"><div class="ico">📱</div><h3>Mobile Friendly</h3><p>Responsive layouts that adapt to phones, tablets and computers.</p></div>
+<div class="service"><div class="ico">🛠️</div><h3>Updates & Support</h3><p>Content updates, new sections and design improvements.</p></div>
+</div>
+</div>
+</section>
+
+<section id="pricing">
+<div class="wrap">
+<div class="sectionhead">
+<div class="eyebrow">Simple packages</div>
+<h2>Starting Packages</h2>
+<p>Sample starting prices. Final price depends on pages, features and content.</p>
+</div>
+<div class="prices">
+<div class="pricebox">
+<h3>Starter</h3><div class="amount">Rs. 3,000+</div>
+<p style="color:var(--muted)">For a simple online presence.</p>
+<ul><li>One-page website</li><li>Mobile-friendly design</li><li>Contact section</li><li>Basic styling</li></ul>
+<a class="outlinebtn" href="#contact">Choose Starter</a>
+</div>
+<div class="pricebox featured">
+<h3>Business</h3><div class="amount">Rs. 7,000+</div>
+<p style="color:var(--muted)">For growing businesses.</p>
+<ul><li>Up to 5 sections/pages</li><li>Premium design</li><li>Gallery and services</li><li>Enquiry form demo</li></ul>
+<a class="goldbtn" href="#contact">Choose Business</a>
+</div>
+<div class="pricebox">
+<h3>Store / Advanced</h3><div class="amount">Rs. 12,000+</div>
+<p style="color:var(--muted)">For catalogues and advanced layouts.</p>
+<ul><li>Product catalogue</li><li>Search and cart demo</li><li>Custom sections</li><li>Order enquiry flow</li></ul>
+<a class="outlinebtn" href="#contact">Choose Advanced</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="contactbox">
+<div>
+<div class="eyebrow">Let's work together</div>
+<h2>Have a website idea?</h2>
+<p>Send your project details. This demo form opens your email app if it is configured. For real client work, confirm the requirements, price and delivery date with the client first.</p>
+<p><b style="color:var(--gold)">ANZAR WEB STUDIO</b><br>Website Design • Business Websites • Online Stores</p>
+</div>
+<form class="contactform" onsubmit="sendStudio(event)">
+<input id="cname" placeholder="Your name" required>
+<input id="ccontact" placeholder="WhatsApp or email" required>
+<select id="ctype">
+<option>Business Website</option>
+<option>School Website</option>
+<option>Restaurant Website</option>
+<option>Online Store</option>
+<option>Medical Website</option>
+<option>Travel Website</option>
+<option>Other</option>
+</select>
+<textarea id="cmessage" placeholder="Tell us about your website"></textarea>
+<button class="goldbtn" type="submit">Send Enquiry</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap footerrow">
+<span>© 2026 ANZAR WEB STUDIO. Demo portfolio.</span>
+<span>Designed with purpose.</span>
+</div>
+</footer>
+</div>
+
+<div id="demo" class="hidden">
+<header class="demohead">
+<div class="wrap">
+<a class="brand" href="#" onclick="backStudio();return false">ANZAR <span>WEB STUDIO</span></a>
+<button class="outlinebtn" onclick="backStudio()">← Back to Studio</button>
+</div>
+</header>
+<main class="demomain wrap" id="democontent"></main>
+<footer>
+<div class="wrap footerrow">
+<span>Demo website by ANZAR WEB STUDIO</span>
+<button class="smallbtn" onclick="backStudio()">Return to portfolio</button>
+</div>
+</footer>
+</div>
+<script>
+const studio=document.getElementById('studio');
+const demo=document.getElementById('demo');
+const content=document.getElementById('democontent');
+
+function openDemo(which){
+ studio.classList.add('hidden');
+ demo.classList.remove('hidden');
+ window.scrollTo(0,0);
+ renderDemo(which);
+}
+
+function backStudio(){
+ demo.classList.add('hidden');
+ studio.classList.remove('hidden');
+ window.scrollTo(0,0);
+}
+
+function notify(msg){alert(msg)}
+
+function renderDemo(which){
+const pages={
+
+school:`
+<div class="demohero" style="--demoimg:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1400')">
+<div class="eyebrow">Learn • Lead • Succeed</div>
+<h1>MODERN ACADEMY</h1>
+<p>Building bright futures through quality education, caring teachers and a supportive learning environment.</p>
+<button class="goldbtn" style="width:max-content" onclick="document.getElementById('admission').scrollIntoView({behavior:'smooth'})">Apply for Admission</button>
+</div>
+<div class="demogrid">
+<div class="demotile"><h3>Our Classes</h3><p>Primary • Middle • Secondary</p></div>
+<div class="demotile"><h3>Experienced Teachers</h3><p>Supportive staff focused on student progress.</p></div>
+<div class="demotile"><h3>School Timings</h3><p>Monday to Saturday • 8:00 AM – 2:00 PM</p></div>
+</div>
+<h2 style="margin-top:35px" id="admission">Admission Enquiry</h2>
+<form class="demoform" onsubmit="demoSubmit(event,'Admission enquiry')">
+<input placeholder="Student name" required>
+<input placeholder="Parent / guardian name" required>
+<select><option>Select class</option><option>Class 1–5</option><option>Class 6–8</option><option>Class 9–10</option></select>
+<input placeholder="Contact number" required>
+<button class="goldbtn">Submit Enquiry</button>
+</form>`,
+
+restaurant:`
+<div class="demohero" style="--demoimg:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400')">
+<div class="eyebrow">Fresh • Tasty • Made with care</div>
+<h1>ANZAR FOOD HOUSE</h1>
+<p>Delicious meals, fresh ingredients and a welcoming place for family and friends.</p>
+<button class="goldbtn" style="width:max-content" onclick="document.getElementById('menuitems').scrollIntoView({behavior:'smooth'})">Explore Menu</button>
+</div>
+<h2 style="margin-top:35px" id="menuitems">Popular Menu</h2>
+<div class="demogrid" id="foodlist"></div>
+<div class="cartbar">
+<b id="cartcount">Cart: 0 items • Rs. 0</b>
+<button class="goldbtn" onclick="checkoutFood()">Place Sample Order</button>
+</div>`,
+
+shop:`
+<div class="demohero" style="--demoimg:url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400')">
+<div class="eyebrow">Everyday essentials</div>
+<h1>ANZAR MART</h1>
+<p>Discover useful products across daily needs, fashion, home and technology.</p>
+<input id="shopsearch" oninput="filterShop()" placeholder="Search products..." style="max-width:350px;padding:13px;border-radius:8px;border:1px solid #777;background:#111;color:white">
+</div>
+<div class="demogrid" id="shoplist"></div>
+<div class="cartbar">
+<b id="shopcart">Cart: 0 items • Rs. 0</b>
+<button class="goldbtn" onclick="notify('This is a sample cart. Connect a real payment and order system before selling.')">Checkout Demo</button>
+</div>`,
+
+medical:`
+<div class="demohero" style="--demoimg:url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1400')">
+<div class="eyebrow">Care • Health • Wellness</div>
+<h1>ANZAR MEDICAL STORE</h1>
+<p>Your sample online health and pharmacy catalogue. Always use medicines under qualified professional guidance.</p>
+</div>
+<div class="demogrid">
+<div class="demotile"><h3>Personal Care</h3><p>Daily hygiene and personal care essentials.</p></div>
+<div class="demotile"><h3>First Aid</h3><p>Basic first-aid and home-care supplies.</p></div>
+<div class="demotile"><h3>Health Products</h3><p>General wellness and healthcare accessories.</p></div>
+</div>
+<h2 style="margin-top:35px">Contact / Product Enquiry</h2>
+<form class="demoform" onsubmit="demoSubmit(event,'Medical store enquiry')">
+<input placeholder="Your name" required>
+<input placeholder="Contact number" required>
+<textarea placeholder="Write your enquiry" required></textarea>
+<button class="goldbtn">Send Enquiry</button>
+</form>`,
+
+travel:`
+<div class="demohero" style="--demoimg:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1400')">
+<div class="eyebrow">Explore • Discover • Travel</div>
+<h1>ANZAR TRAVEL</h1>
+<p>Plan your next journey with sample holiday and Umrah enquiry packages.</p>
+<button class="goldbtn" style="width:max-content" onclick="document.getElementById('travelrequest').scrollIntoView({behavior:'smooth'})">Request a Package</button>
+</div>
+<div class="demogrid">
+<div class="demotile"><h3>Umrah Enquiry</h3><p>Ask about dates, hotel options and travel arrangements.</p></div>
+<div class="demotile"><h3>Family Holidays</h3><p>Explore sample family trip ideas and itineraries.</p></div>
+<div class="demotile"><h3>Custom Trips</h3><p>Tell us your destination and preferred travel dates.</p></div>
+</div>
+<h2 style="margin-top:35px" id="travelrequest">Travel Enquiry</h2>
+<form class="demoform" onsubmit="demoSubmit(event,'Travel enquiry')">
+<input placeholder="Your name" required>
+<input placeholder="Contact number" required>
+<select><option>Choose package</option><option>Umrah</option><option>Family Holiday</option><option>Custom Trip</option></select>
+<input placeholder="Preferred travel month">
+<button class="goldbtn">Request Details</button>
+</form>`
+};
+
+content.innerHTML=pages[which]||'<h2>Demo not found</h2>';
+
+if(which==='restaurant')buildFood();
+if(which==='shop')buildShop();
+}
+
+function demoSubmit(e,label){
+ e.preventDefault();
+ notify(label+' received in this demo. No data is stored or sent.');
+}
+
+function sendStudio(e){
+ e.preventDefault();
+ const subject=encodeURIComponent('ANZAR WEB STUDIO enquiry - '+document.getElementById('ctype').value);
+ const body=encodeURIComponent(
+ 'Name: '+document.getElementById('cname').value+
+ '\nContact: '+document.getElementById('ccontact').value+
+ '\nProject: '+document.getElementById('ctype').value+
+ '\nDetails: '+document.getElementById('cmessage').value
+ );
+ window.location.href='mailto:anzaraslam29@gmail.com ?subject='+subject+'&body='+body;
+ notify('Your email app should open. If it does not, copy the details and send them manually.');
+}
+
+const foods=[
+['Zinger Burger',650],
+['Chicken Pizza',1200],
+['Loaded Fries',450],
+['Club Sandwich',550],
+['Chicken Biryani',400],
+['Fresh Juice',250]
+];
+
+let foodCart=[];
+
+function buildFood(){
+ foodCart=[];
+ document.getElementById('foodlist').innerHTML=foods.map((f,i)=>`
+ <div class="demotile fooditem">
+ <div><h3>${f[0]}</h3><p>Freshly prepared • Sample menu</p></div>
+ <span class="foodprice">Rs. ${f[1]}</span>
+ <button class="smallbtn" onclick="addFood(${i})">Add</button>
+ </div>`).join('');
+ updateFood();
+}
+
+function addFood(i){
+ foodCart.push(foods[i]);
+ updateFood();
+}
+
+function updateFood(){
+ document.getElementById('cartcount').textContent=
+ 'Cart: '+foodCart.length+' items • Rs. '+
+ foodCart.reduce((s,x)=>s+x[1],0);
+}
+
+function checkoutFood(){
+ if(!foodCart.length)return notify('Add an item to your cart first.');
+ notify('Sample order total: Rs. '+
+ foodCart.reduce((s,x)=>s+x[1],0)+
+ '. No real order was sent.');
+}
+
+const products=[
+['Classic T-Shirt','Fashion',1200],
+['Everyday Backpack','Accessories',2400],
+['Coffee Mug','Home',450],
+['Wireless Mouse','Tech',1600],
+['Water Bottle','Home',700],
+['Notebook Set','Stationery',350]
+];
+
+let shopItems=[];
+
+function buildShop(){
+ shopItems=[];
+ document.getElementById('shoplist').innerHTML=products.map((p,i)=>`
+ <div class="demotile shopproduct" data-name="${p[0].toLowerCase()} ${p[1].toLowerCase()}">
+ <div class="eyebrow">${p[1]}</div>
+ <h3>${p[0]}</h3>
+ <p>Sample product listing</p>
+ <div class="cardfoot">
+ <b style="color:var(--gold)">Rs. ${p[2]}</b>
+ <button class="smallbtn" onclick="addShop(${i})">Add to cart</button>
+ </div>
+ </div>`).join('');
+ updateShop();
+}
+
+function filterShop(){
+ const q=document.getElementById('shopsearch').value.toLowerCase();
+ document.querySelectorAll('.shopproduct').forEach(x=>{
+ x.style.display=x.dataset.name.includes(q)?'block':'none';
+ });
+}
+
+function addShop(i){
+ shopItems.push(products[i]);
+ updateShop();
+}
+
+function updateShop(){
+ document.getElementById('shopcart').textContent=
+ 'Cart: '+shopItems.length+' items • Rs. '+
+ shopItems.reduce((s,x)=>s+x[2],0);
+}
+</script>
+</body>
+</html>
